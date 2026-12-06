@@ -66,7 +66,7 @@ public class MainMenuPanel extends JPanel {
         cpuGroup.add(createAlgorithmCard(
                 "Shortest Job First (SJF)",
                 "Non-preemptive CPU scheduling",
-                "Owner: Diana Jhane Tagal",
+                "Owner: Andrei Isaiah Bryle Co",
                 new Color(37, 99, 235),
                 new ActionListener() {
                     @Override
@@ -77,7 +77,7 @@ public class MainMenuPanel extends JPanel {
         cpuGroup.add(createAlgorithmCard(
                 "Shortest Remaining Time First (SRTF)",
                 "Preemptive CPU scheduling",
-                "Owner: Andrei Isaiah Bryle Co",
+                "Owner: Diana Jhane Tagal",
                 new Color(37, 99, 235),
                 new ActionListener() {
                     @Override

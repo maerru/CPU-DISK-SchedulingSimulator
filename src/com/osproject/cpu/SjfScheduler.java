@@ -9,7 +9,7 @@ import java.util.Set;
 
 /**
  * Shortest Job First (SJF) - Non-Preemptive CPU Scheduling Algorithm.
- * Owner: Diana Jhane Tagal
+ * Owner: Andrei Isaiah Bryle Co
  */
 public class SjfScheduler implements CpuScheduler {
 
@@ -25,7 +25,7 @@ public class SjfScheduler implements CpuScheduler {
 
     @Override
     public String getOwner() {
-        return "Diana Jhane Tagal";
+        return "Andrei Isaiah Bryle Co";
     }
 
     @Override

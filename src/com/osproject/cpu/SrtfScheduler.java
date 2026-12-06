@@ -7,7 +7,7 @@ import java.util.List;
 
 /**
  * Shortest Remaining Time First (SRTF) - Preemptive CPU Scheduling Algorithm.
- * Owner: Andrei Isaiah Bryle Co
+ * Owner: Diana Jhane Tagal
  */
 public class SrtfScheduler implements CpuScheduler {
 
@@ -35,7 +35,7 @@ public class SrtfScheduler implements CpuScheduler {
 
     @Override
     public String getOwner() {
-        return "Andrei Isaiah Bryle Co";
+        return "Diana Jhane Tagal";
     }
 
     @Override

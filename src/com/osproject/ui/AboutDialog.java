@@ -66,10 +66,10 @@ public class AboutDialog extends JDialog {
         membersPanel.add(new JLabel("SCAN, C-SCAN (Disk Scheduling)"));
 
         membersPanel.add(new JLabel("Andrei Isaiah Bryle Co"));
-        membersPanel.add(new JLabel("SRTF (CPU Scheduling)"));
+        membersPanel.add(new JLabel("SJF (CPU Scheduling)"));
 
         membersPanel.add(new JLabel("Diana Jhane Tagal"));
-        membersPanel.add(new JLabel("SJF (CPU Scheduling)"));
+        membersPanel.add(new JLabel("SRTF (CPU Scheduling)"));
 
         bodyPanel.add(membersPanel, BorderLayout.CENTER);
 

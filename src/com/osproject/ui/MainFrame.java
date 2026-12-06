@@ -93,14 +93,14 @@ public class MainFrame extends JFrame {
         fileMenu.add(exitItem);
 
         JMenu cpuMenu = new JMenu("CPU Scheduling");
-        JMenuItem sjfItem = new JMenuItem("SJF (Diana Jhane Tagal)");
+        JMenuItem sjfItem = new JMenuItem("SJF (Andrei Isaiah Bryle Co)");
         sjfItem.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
                 showCard(CARD_SJF);
             }
         });
-        JMenuItem srtfItem = new JMenuItem("SRTF (Andrei Isaiah Bryle Co)");
+        JMenuItem srtfItem = new JMenuItem("SRTF (Diana Jhane Tagal)");
         srtfItem.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
