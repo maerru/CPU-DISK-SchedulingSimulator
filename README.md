@@ -4,8 +4,8 @@ Standalone Java Swing application simulating CPU Scheduling (**SJF**, **SRTF**) 
 
 ## Group Members & Assigned Algorithms
 - **Manoah Linuel Dane** — SCAN, C-SCAN (Disk Scheduling)
-- **Andrei Isaiah Bryle Co** — SRTF (CPU Scheduling)
-- **Diana Jhane Tagal** — SJF (CPU Scheduling)
+- **Andrei Isaiah Bryle Co** — SJF (CPU Scheduling)
+- **Diana Jhane Tagal** — SRTF (CPU Scheduling)
 
 ## Running the Application
 
